@@ -10,12 +10,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/tu-usuario/koto-client.git"
+    "url": "https://github.com/TU-USUARIO/koto-client.git"
   },
   "bugs": {
-    "url": "https://github.com/tu-usuario/koto-client/issues"
+    "url": "https://github.com/TU-USUARIO/koto-client/issues"
   },
-  "homepage": "https://github.com/tu-usuario/koto-client#readme",
+  "homepage": "https://github.com/TU-USUARIO/koto-client#readme",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "electron .",
