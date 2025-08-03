@@ -1,0 +1,80 @@
+{
+  "name": "koto-client",
+  "version": "1.0.0",
+  "description": "Cliente desktop para Koto con música de D&D integrada vía OpenTogetherTube",
+  "main": "index.js",
+  "author": {
+    "name": "Tu Nombre",
+    "email": "tu.email@example.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/koto-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/koto-client/issues"
+  },
+  "homepage": "https://github.com/tu-usuario/koto-client#readme",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win",
+    "build:portable": "electron-builder --win portable",
+    "dist": "npm run build",
+    "clean": "rimraf dist build",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "keywords": [
+    "koto",
+    "desktop",
+    "client",
+    "dnd",
+    "dungeons-dragons",
+    "music",
+    "opentogethertube",
+    "electron",
+    "gaming"
+  ],
+  "dependencies": {
+  },
+  "devDependencies": {
+    "electron": "^37.2.5",
+    "electron-builder": "^24.13.3"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "build": {
+    "appId": "com.koto.client",
+    "productName": "Koto Client",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.js",
+      "icono.ico",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "icono.ico",
+      "forceCodeSigning": false,
+      "signAndEditExecutable": false,
+      "signExts": null
+    },
+    "portable": {
+      "artifactName": "KotoClient-v${version}-Portable.exe"
+    },
+    "nsis": false
+  }
+}
